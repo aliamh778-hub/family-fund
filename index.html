@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="صندوق العائلة — منصة موحّدة للاشتراكات والمساعدات والمبادرات العائلية." />
+  <meta name="theme-color" content="#0c493a" />
+  <title>صندوق العائلة</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+
+  <div id="landing-view">
+    <header class="site-header" id="top">
+      <div class="site-container header-inner">
+        <a class="brand" href="#top" aria-label="صندوق العائلة — الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 56" role="img"><path d="M24 2 6 14v26l18 12 18-12V14L24 2Z"/><path d="M24 10v34M24 18l-8-5M24 27l10-7M24 34l-10-6M16 13v10l8 5M34 20v11l-10 7"/></svg>
+          </span>
+          <span>صندوق العائلة</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+          <a href="#about">عن الصندوق</a>
+          <a href="#membership">العضوية</a>
+          <a href="#initiatives">المبادرات</a>
+          <a href="#faq">الأسئلة الشائعة</a>
+        </nav>
+
+        <button class="button button-primary header-login" data-action="login">
+          <span data-icon="user"></span> دخول الأعضاء
+        </button>
+        <button class="icon-button mobile-menu-button" id="mobile-menu-button" aria-label="فتح القائمة" aria-expanded="false">
+          <span data-icon="menu"></span>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="التنقل على الهاتف" hidden>
+        <a href="#about">عن الصندوق</a>
+        <a href="#membership">العضوية</a>
+        <a href="#initiatives">المبادرات</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <button class="button button-primary" data-action="login">دخول الأعضاء</button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero site-container" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <h1 id="hero-title">عطاء يجمعنا،<br /><span>وأثر يبقى</span></h1>
+          <p>منصة موحّدة لإدارة اشتراكات العائلة، ودعم المحتاج، وصناعة مبادرات تقرّبنا من بعض.</p>
+          <div class="hero-actions">
+            <button class="button button-primary button-large" data-action="join">انضم إلى الصندوق</button>
+            <a class="button button-secondary button-large" href="#initiatives">استكشف المبادرات</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="عائلة تجتمع في أجواء دافئة">
+          <div class="hero-image-shell">
+            <img src="assets/family-hero.png" alt="اجتماع عائلي دافئ يضم عدة أجيال" />
+          </div>
+          <div class="hero-seal" aria-hidden="true">
+            <span data-icon="heart-hand"></span>
+            <strong>معًا نصنع الأثر</strong>
+          </div>
+          <div class="hero-dots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="impact-section" id="about" aria-labelledby="impact-title">
+        <div class="site-container impact-intro reveal">
+          <div>
+            <h2 id="impact-title">صندوق واحد.<br />أثر يصل للجميع.</h2>
+          </div>
+          <p>ندير اشتراكات العائلة بشفافية، وندعم المحتاج بسرية، ونبني مبادرات تحدث فرقًا حقيقيًا في حياتنا ومجتمعنا.</p>
+        </div>
+
+        <div class="site-container principles reveal">
+          <article class="principle">
+            <span class="principle-number">01</span>
+            <span class="principle-icon" data-icon="document"></span>
+            <h3>الشفافية</h3>
+            <p>وضوح في الاشتراكات والمصروفات وإيصال موثّق لكل عملية.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">02</span>
+            <span class="principle-icon" data-icon="heart-hand"></span>
+            <h3>التكافل</h3>
+            <p>نتعاون لندعم بعضنا ونصنع أثرًا يصل لمن يحتاجه.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">03</span>
+            <span class="principle-icon" data-icon="shield"></span>
+            <h3>الخصوصية</h3>
+            <p>نحمي بيانات العائلة ونفصل الصلاحيات في كل خطوة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="initiatives-section" id="initiatives" aria-labelledby="initiatives-title">
+        <div class="site-container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="section-label">مبادراتنا</p>
+              <h2 id="initiatives-title">مبادرات تصنع الفرق</h2>
+            </div>
+            <a class="text-link" href="#membership">اكتشف كل المبادرات <span data-icon="arrow-left"></span></a>
+          </div>
+
+          <div class="initiative-layout reveal">
+            <article class="initiative-feature">
+              <img src="assets/winter-initiative.png" alt="تجهيز ملابس وبطانيات لمبادرة كسوة الشتاء" />
+              <div class="initiative-copy">
+                <span class="initiative-date">يبدأ في 1 نوفمبر</span>
+                <h3>كسوة الشتاء</h3>
+                <p>نوفر ملابس شتوية دافئة لمن يحتاجها، ونصل إلى الأسر قبل حلول البرد.</p>
+                <div class="initiative-progress" aria-label="تم جمع 68 بالمئة من الهدف">
+                  <div><span>تم جمع 34,000 ر.س</span><span>الهدف 50,000 ر.س</span></div>
+                  <span class="progress-track"><span style="width: 68%"></span></span>
+                </div>
+                <button class="text-link inline-action" data-action="contribute">ساهم في المبادرة <span data-icon="arrow-left"></span></button>
+              </div>
+            </article>
+
+            <article class="initiative-secondary">
+              <img src="assets/annual-gathering.png" alt="ملتقى عائلي مسائي في فناء خارجي" />
+              <div>
+                <span class="initiative-date">25 سبتمبر 2026</span>
+                <h3>ملتقى العائلة السنوي</h3>
+                <p>نجتمع لنتعارف ونتشارك الخبرات ونحتفي بروابطنا في أجواء عائلية مميزة.</p>
+                <button class="text-link inline-action" data-action="login">سجّل حضورك <span data-icon="arrow-left"></span></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="membership-section" id="membership" aria-labelledby="membership-title">
+        <div class="site-container">
+          <div class="membership-copy reveal">
+            <p class="section-label">العضوية</p>
+            <h2 id="membership-title">رحلتك معنا واضحة من أول خطوة</h2>
+            <p>نرافقك من الدعوة إلى صناعة الأثر، بخطوات بسيطة يمكن إتمامها من الهاتف.</p>
+            <button class="button button-primary" data-action="join">ابدأ طلب العضوية</button>
+          </div>
+
+          <ol class="journey reveal">
+            <li>
+              <span class="journey-index">1</span>
+              <span class="journey-icon" data-icon="mail"></span>
+              <h3>الدعوة</h3>
+              <p>يصلك رابط آمن من أحد أفراد العائلة المخوّلين.</p>
+            </li>
+            <li>
+              <span class="journey-index">2</span>
+              <span class="journey-icon" data-icon="user-check"></span>
+              <h3>تفعيل الحساب</h3>
+              <p>فعّل حسابك وأكمل بياناتك الأساسية بخطوات يسيرة.</p>
+            </li>
+            <li>
+              <span class="journey-index">3</span>
+              <span class="journey-icon" data-icon="card"></span>
+              <h3>سداد الاشتراك</h3>
+              <p>اختر طريقة السداد المناسبة واستلم إيصالك فورًا.</p>
+            </li>
+            <li>
+              <span class="journey-index">4</span>
+              <span class="journey-icon" data-icon="sprout"></span>
+              <h3>صناعة الأثر</h3>
+              <p>شارك في المبادرات وكن جزءًا من أثر العائلة.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="site-container faq-layout">
+          <div class="faq-intro reveal">
+            <p class="section-label">الأسئلة الشائعة</p>
+            <h2 id="faq-title">إجابات واضحة<br />قبل أن تبدأ</h2>
+            <p>لم تجد إجابتك؟ فريق الدعم جاهز لمساعدتك بسرية ووضوح.</p>
+            <a class="text-link" href="mailto:support@familyfund.sa">تواصل مع الدعم <span data-icon="arrow-left"></span></a>
+          </div>
+          <div class="accordion reveal">
+            <details open>
+              <summary>كيف أنضم إلى صندوق العائلة؟ <span data-icon="plus"></span></summary>
+              <p>الانضمام يكون عبر دعوة من عضو مخوّل أو بطلب عضوية يخضع للتحقق والمراجعة.</p>
+            </details>
+            <details>
+              <summary>هل بيانات طلبات المساعدة سرية؟ <span data-icon="plus"></span></summary>
+              <p>نعم. لا يطّلع على الطلب إلا فريق المراجعة المخوّل، وتُسجل جميع عمليات الوصول.</p>
+            </details>
+            <details>
+              <summary>كيف أستلم إيصال الاشتراك؟ <span data-icon="plus"></span></summary>
+              <p>يصدر الإيصال تلقائيًا بعد تأكيد الدفع، ويمكن تنزيله من صفحة المدفوعات.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="site-container reveal">
+          <div>
+            <h2>كل مساهمة تكتب فصلًا جديدًا من أثر العائلة.</h2>
+            <p>كن قريبًا من أهلك، وشارك في بناء صندوق أكثر شفافية واستدامة.</p>
+          </div>
+          <button class="button button-coral button-large" data-action="join">انضم إلى الصندوق</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 56"><path d="M24 2 6 14v26l18 12 18-12V14L24 2Z"/><path d="M24 10v34M24 18l-8-5M24 27l10-7M24 34l-10-6M16 13v10l8 5M34 20v11l-10 7"/></svg></span>
+            <span>صندوق العائلة</span>
+          </a>
+          <p>منصة موحّدة لإدارة اشتراكات العائلة ودعم المحتاج وصناعة أثر مشترك.</p>
+        </div>
+        <div>
+          <h3>روابط سريعة</h3>
+          <a href="#about">عن الصندوق</a><a href="#membership">العضوية</a><a href="#initiatives">المبادرات</a>
+        </div>
+        <div>
+          <h3>المساعدة والدعم</h3>
+          <a href="#faq">الأسئلة الشائعة</a><a href="#">سياسة الخصوصية</a><a href="mailto:support@familyfund.sa">تواصل معنا</a>
+        </div>
+        <div>
+          <h3>تواصل معنا</h3>
+          <a href="tel:8001234567">800 123 4567</a><a href="mailto:info@familyfund.sa">info@familyfund.sa</a><span>الأحد — الخميس، 9:00 — 5:00</span>
+        </div>
+      </div>
+      <div class="site-container footer-bottom"><span>© 2026 صندوق العائلة. جميع الحقوق محفوظة.</span><span>صُنع ليدوم أثر العائلة</span></div>
+    </footer>
+  </div>
+
+  <div id="portal-view" hidden>
+    <div class="portal-shell">
+      <aside class="portal-sidebar" aria-label="التنقل داخل حساب العضو">
+        <button class="sidebar-close icon-button" id="sidebar-close" aria-label="إغلاق القائمة"><span data-icon="close"></span></button>
+        <a class="portal-brand" href="#" data-portal-section="home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 56"><path d="M24 2 6 14v26l18 12 18-12V14L24 2Z"/><path d="M24 10v34M24 18l-8-5M24 27l10-7M24 34l-10-6M16 13v10l8 5M34 20v11l-10 7"/></svg></span>
+          <strong>صندوق العائلة</strong>
+        </a>
+        <nav class="portal-nav">
+          <button class="active" data-portal-section="home"><span data-icon="home"></span> الرئيسية</button>
+          <button data-portal-section="subscriptions"><span data-icon="document"></span> اشتراكاتي</button>
+          <button data-portal-section="payments"><span data-icon="card"></span> المدفوعات</button>
+          <button data-portal-section="assistance"><span data-icon="heart-hand"></span> طلبات المساعدة</button>
+          <button data-portal-section="initiatives"><span data-icon="users"></span> المبادرات</button>
+          <button data-portal-section="messages"><span data-icon="mail"></span> الرسائل <span class="nav-count">2</span></button>
+        </nav>
+        <div class="portal-nav portal-nav-bottom">
+          <button data-portal-section="support"><span data-icon="headphones"></span> الدعم</button>
+          <button data-portal-section="settings"><span data-icon="settings"></span> الإعدادات</button>
+        </div>
+        <button class="portal-profile" data-action="logout">
+          <span class="avatar">ف</span>
+          <span><strong>فيصل السالم</strong><small>عضو</small></span>
+          <span data-icon="logout"></span>
+        </button>
+      </aside>
+      <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+      <main class="portal-main" id="portal-main">
+        <header class="portal-topbar">
+          <button class="icon-button portal-menu" id="portal-menu" aria-label="فتح قائمة الحساب"><span data-icon="menu"></span></button>
+          <div>
+            <h1 id="portal-page-title">حياك الله، فيصل</h1>
+            <p id="portal-page-subtitle">هذه نظرة سريعة على حسابك في صندوق العائلة.</p>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-button notification-button" id="notification-button" aria-label="الإشعارات" aria-expanded="false"><span data-icon="bell"></span><span class="notification-dot"></span></button>
+            <button class="avatar-button" aria-label="حساب فيصل السالم">ف</button>
+          </div>
+          <div class="notification-popover" id="notification-popover" hidden>
+            <div class="popover-header"><strong>الإشعارات</strong><button class="text-link" id="mark-read">تحديد كمقروء</button></div>
+            <article><span class="notice-icon success"><span data-icon="check"></span></span><div><strong>تم تأكيد سداد اشتراك أغسطس</strong><small>منذ 5 دقائق</small></div></article>
+            <article><span class="notice-icon coral"><span data-icon="calendar"></span></span><div><strong>موعد ملتقى العائلة اقترب</strong><small>منذ ساعة</small></div></article>
+            <button class="button button-ghost full-width" data-portal-section="messages">عرض كل الإشعارات</button>
+          </div>
+        </header>
+
+        <section id="portal-content" class="portal-content" aria-live="polite"></section>
+      </main>
+    </div>
+  </div>
+
+  <div class="dialog-backdrop" id="dialog-backdrop" hidden></div>
+  <section class="dialog" id="login-dialog" role="dialog" aria-modal="true" aria-labelledby="login-title" hidden>
+    <button class="dialog-close icon-button" data-close-dialog aria-label="إغلاق"><span data-icon="close"></span></button>
+    <div class="dialog-icon"><span data-icon="user"></span></div>
+    <h2 id="login-title">مرحبًا بعودتك</h2>
+    <p>ادخل إلى حسابك لمتابعة اشتراكاتك ومبادرات العائلة.</p>
+    <form id="login-form">
+      <label>رقم الجوال <input type="tel" name="phone" inputmode="tel" value="05 1234 5678" required /></label>
+      <label>كلمة المرور <input type="password" name="password" value="12345678" required /></label>
+      <div class="form-row"><label class="check-label"><input type="checkbox" /> تذكرني</label><button type="button" class="text-link">نسيت كلمة المرور؟</button></div>
+      <button class="button button-primary full-width button-large" type="submit">دخول آمن</button>
+      <p class="demo-note"><span data-icon="info"></span> هذه نسخة تجريبية؛ البيانات معبأة لتجربة الموقع مباشرة.</p>
+    </form>
+  </section>
+
+  <section class="dialog" id="join-dialog" role="dialog" aria-modal="true" aria-labelledby="join-title" hidden>
+    <button class="dialog-close icon-button" data-close-dialog aria-label="إغلاق"><span data-icon="close"></span></button>
+    <div class="dialog-icon"><span data-icon="user-check"></span></div>
+    <h2 id="join-title">ابدأ طلب العضوية</h2>
+    <p>أدخل بياناتك الأساسية وسيتواصل معك فريق العضوية للتحقق.</p>
+    <form id="join-form">
+      <div class="field-grid"><label>الاسم الكامل <input name="name" autocomplete="name" required /></label><label>رقم الجوال <input name="phone" type="tel" inputmode="tel" required /></label></div>
+      <label>صلة القرابة <select name="relation" required><option value="">اختر صلة القرابة</option><option>ابن / ابنة</option><option>حفيد / حفيدة</option><option>قريب من الدرجة الأولى</option><option>أخرى</option></select></label>
+      <label class="check-label consent"><input type="checkbox" required /> أوافق على التحقق من بيانات العضوية وفق سياسة الخصوصية.</label>
+      <button class="button button-primary full-width button-large" type="submit">إرسال الطلب</button>
+    </form>
+  </section>
+
+  <section class="dialog" id="payment-dialog" role="dialog" aria-modal="true" aria-labelledby="payment-title" hidden>
+    <button class="dialog-close icon-button" data-close-dialog aria-label="إغلاق"><span data-icon="close"></span></button>
+    <div class="dialog-icon"><span data-icon="card"></span></div>
+    <h2 id="payment-title">سداد الاشتراك</h2>
+    <p>اشتراك سبتمبر 2026</p>
+    <div class="payment-amount"><span>المبلغ المستحق</span><strong>300 <small>ر.س</small></strong></div>
+    <form id="payment-form">
+      <fieldset class="payment-methods"><legend>اختر طريقة الدفع</legend><label><input type="radio" name="method" value="mada" checked /><span data-icon="card"></span><span><strong>مدى</strong><small>دفع فوري وآمن</small></span></label><label><input type="radio" name="method" value="bank" /><span data-icon="bank"></span><span><strong>تحويل بنكي</strong><small>ارفع إيصال التحويل</small></span></label></fieldset>
+      <button class="button button-primary full-width button-large" type="submit">تأكيد سداد 300 ر.س</button>
+      <p class="secure-note"><span data-icon="lock"></span> عملية آمنة ومشفرة — لا نحفظ بيانات بطاقتك.</p>
+    </form>
+  </section>
+
+  <section class="dialog dialog-wide" id="assistance-dialog" role="dialog" aria-modal="true" aria-labelledby="assistance-title" hidden>
+    <button class="dialog-close icon-button" data-close-dialog aria-label="إغلاق"><span data-icon="close"></span></button>
+    <div class="dialog-header-row"><div><div class="dialog-icon"><span data-icon="heart-hand"></span></div><h2 id="assistance-title">طلب مساعدة جديد</h2><p>يحفظ طلبك بسرية ولا يراه إلا فريق المراجعة المخوّل.</p></div><span class="privacy-chip"><span data-icon="lock"></span> خاص وسري</span></div>
+    <form id="assistance-form">
+      <div class="field-grid"><label>نوع المساعدة <select required><option value="">اختر النوع</option><option>طارئة</option><option>علاجية</option><option>تعليمية</option><option>معيشية</option></select></label><label>المبلغ المطلوب <input type="number" min="1" placeholder="0 ر.س" required /></label></div>
+      <label>وصف مختصر للحالة <textarea rows="4" maxlength="500" placeholder="اكتب المعلومات التي تساعد اللجنة على فهم الطلب…" required></textarea><small>لن تظهر هذه التفاصيل لأي عضو آخر.</small></label>
+      <div class="form-actions"><button type="button" class="button button-secondary" data-close-dialog>حفظ كمسودة</button><button class="button button-primary" type="submit">تقديم الطلب بأمان</button></div>
+    </form>
+  </section>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>
